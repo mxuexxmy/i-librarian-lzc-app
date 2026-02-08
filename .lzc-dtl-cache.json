@@ -1,0 +1,32 @@
+{
+  "name": "I-Librarian",
+  "package": "xyz.mxue.ilibrarian",
+  "description": "I-Librarian 是一项在线服务，可以整理您的 PDF 论文和办公文档收藏",
+  "homepage": "https://github.com/mkucej/i-librarian-free",
+  "author": "mkucej",
+  "app_features": [],
+  "subdomain": "ilibrarian",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "i-librarian_8888_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_cgrima_i-librarian": {
+    "originalImage": "cgrima/i-librarian",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/cgrima/i-librarian:f4af19bd6117fa9e",
+    "timestamp": "2025-04-13T05:33:56.196Z"
+  },
+  "i-librarian_volume_/app/data_action": "emptyDir",
+  "i-librarian_volume_/app/data_location": "app_data",
+  "i-librarian_volume_/etc/localtime_action": "emptyDir",
+  "i-librarian_volume_/etc/localtime_location": "app_data"
+}

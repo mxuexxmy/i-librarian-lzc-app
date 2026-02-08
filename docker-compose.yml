@@ -1,0 +1,9 @@
+services:
+  i-librarian:
+    image: cgrima/i-librarian
+    container_name: I-Librarian
+    ports:
+      - 8888:80
+    volumes:
+      - ./data:/app/data
+      - /etc/localtime:/etc/localtime
